@@ -1,3 +1,4 @@
-`ipconfig /all`
-
-- MACアドレスなどを確認できる
+- `ipconfig`
+  - IPアドレスなどを確認できる
+- `ipconfig /all`
+  - MACアドレスなども確認できる
