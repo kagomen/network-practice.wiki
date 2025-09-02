@@ -6,9 +6,9 @@
 ```
 Router>enable 
 Router#configure terminal 
-Router(config)#interface gigabitEthernet 0/0
-Router(config-if)#ip address 192.168.1.254 255.255.255.0
-Router(config-if)#no shutdown // PC-SWはデフォルトで開通しているが、PC-RTはコマンドで開通させる必要がある
+Router(config)#interface gigabitEthernet 0/0 // これから設定するRTインターフェースを指定
+Router(config-if)#ip address 192.168.1.254 255.255.255.0 // 上記で指定したRTインターフェースにIPアドレスを設定
+Router(config-if)#no shutdown // RTインターフェースのポート開放。PC-SWはデフォルトで開通しているが、PC-RTはコマンドで開通させる必要がある
 ```
 
 ※ 1回目の通信はARPの影響で失敗する
