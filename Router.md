@@ -10,3 +10,5 @@ Router(config)#interface gigabitEthernet 0/0
 Router(config-if)#ip address 192.168.1.254 255.255.255.0
 Router(config-if)#no shutdown // PC-SWはデフォルトで開通しているが、PC-RTはコマンドで開通させる必要がある
 ```
+
+- 1回目の通信はARPの影響で失敗する
