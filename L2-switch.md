@@ -1,9 +1,10 @@
-PCとSW（Switch）を接続するには、ストレートケーブルを選択する
-SWは、自分が担当するMACアドレス情報をまとめたテーブルを作成する
+- パケットトレーサーでPCとSW（Switch）を接続するには、ストレートケーブルを選択する
+- SWは、同一ネットワークの機器を接続する
+- SWは、自分が担当するMACアドレス情報をまとめたテーブルを作成する
 
 ```
-Switch>enable
-Switch#show mac-address-table
+Switch> enable
+Switch# show mac-address-table
 
 
           Mac Address Table
