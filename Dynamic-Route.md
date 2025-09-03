@@ -1,3 +1,5 @@
+障害時などに、接続経路を事前に設定したものに自動で切り替えてくれる
+
 ```
 enable
 configure terminal
